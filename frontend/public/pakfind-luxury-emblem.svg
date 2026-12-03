@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#F2D0A9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#291D1E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arch" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2D0A9" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C97C5D" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4E9D6"/>
+      <stop offset="100%" stop-color="#F2D0A9"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="28" fill="#291D1E"/>
+  <rect width="640" height="480" rx="28" fill="url(#glow)"/>
+  <circle cx="320" cy="220" r="158" stroke="#F2D0A9" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="320" cy="220" r="118" stroke="#C97C5D" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <path d="M210 350 V190 C210 129.249 259.249 80 320 80 C380.751 80 430 129.249 430 190 V350 Z" fill="#18232E" stroke="url(#arch)" stroke-width="2"/>
+  <rect x="255" y="150" width="130" height="165" rx="18" fill="url(#card)"/>
+  <rect x="275" y="175" width="90" height="62" rx="10" fill="#18232E"/>
+  <circle cx="320" cy="206" r="16" fill="#C97C5D"/>
+  <path d="M320 194 L323.5 202.5 L332 206 L323.5 209.5 L320 218 L316.5 209.5 L308 206 L316.5 202.5 Z" fill="#F4E9D6"/>
+  <rect x="275" y="254" width="90" height="10" rx="5" fill="#18232E" fill-opacity="0.8"/>
+  <rect x="288" y="274" width="64" height="8" rx="4" fill="#B42318"/>
+  <rect x="175" y="346" width="290" height="12" rx="6" fill="#C97C5D" fill-opacity="0.45"/>
+</svg>

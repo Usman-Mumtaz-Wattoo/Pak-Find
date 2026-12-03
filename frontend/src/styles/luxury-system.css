@@ -1,0 +1,165 @@
+/* PakFind Unified Surface & Dashboard Overrides — Deep Forest Green, Sage, Soft Mint, Pale Lime & Ivory */
+
+/* Elevated surfaces */
+.card,
+.panel,
+.box {
+  background: var(--ivory);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow-s);
+}
+
+/* Auth Split Shell */
+.auth-shell,
+.pf-auth {
+  background: var(--cream);
+}
+
+.auth-shell__aside,
+.pf-auth__aside {
+  background: linear-gradient(155deg, #101D2B 0%, #0A141F 100%);
+  color: #F5F2EB;
+  border-radius: 22px;
+  box-shadow: var(--shadow-l);
+}
+
+.auth-shell__aside h2,
+.auth-shell__aside h1,
+.pf-auth__aside h2 {
+  color: #F5F2EB;
+}
+
+.auth-shell__aside p,
+.pf-auth__aside p {
+  color: rgba(238, 241, 245, 0.84);
+}
+
+.auth-card,
+.pf-auth__card {
+  background: var(--ivory);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: var(--shadow-m);
+}
+
+/* Assistant Panel & Filter Chips */
+.assistant-panel {
+  background: var(--ivory);
+  border: 1px solid var(--line-strong);
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: var(--shadow-s);
+}
+
+.assistant-panel__badge {
+  background: var(--lime-soft);
+  color: var(--lime-ink);
+  border: 1px solid var(--lime);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--mint-50);
+  color: var(--heading);
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Seller & Admin Dashboards — Deep Forest Sidebar + Crisp White/Dark Elevated KPIs */
+.dash__side {
+  background: var(--sidebar-bg);
+  color: var(--sidebar-ink);
+  border-right: 1px solid rgba(213, 174, 112, 0.14);
+}
+
+.dash__side a {
+  border-radius: 12px;
+  transition: background-color var(--t-fast) ease, color var(--t-fast) ease;
+}
+
+.dash__side a:hover {
+  background: var(--sidebar-hover);
+  color: #F5F2EB;
+}
+
+.dash__side a[aria-current='page'],
+.dash__side a.is-active {
+  background: var(--sidebar-active-bg);
+  color: var(--sidebar-active-ink);
+  font-weight: 700;
+}
+
+.dash__main {
+  background: var(--cream);
+}
+
+.kpi,
+.stat-card {
+  background: var(--ivory);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: var(--shadow-s);
+  transition: transform var(--t-med) var(--ease), box-shadow var(--t-med) var(--ease), border-color var(--t-fast) ease;
+}
+
+.kpi:hover,
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-m);
+  border-color: var(--sage);
+}
+
+.chart__bar {
+  background: linear-gradient(180deg, var(--forest-700) 0%, var(--sage) 100%);
+  border-radius: 8px 8px 3px 3px;
+}
+
+.admin .admin__side {
+  background: var(--sidebar-bg);
+  color: var(--sidebar-ink);
+}
+.admin .admin__side .logo__word { color: #F5F2EB; }
+.admin .admin__side .logo__find { color: #D5AE70; }
+.admin .admin__group a:not(.active),
+.admin.seller .admin__group a:not(.active) { color: rgba(245, 242, 235, 0.86); }
+.admin .admin__group a:hover:not(.active),
+.admin.seller .admin__group a:hover:not(.active) { background: var(--sidebar-hover); color: #FFFFFF; }
+.admin .admin__group a.active,
+.admin.seller .admin__group a.active { background: var(--sidebar-active-bg); color: var(--sidebar-active-ink); font-weight: 700; }
+
+.admin .admin__main,
+.admin.seller .admin__main {
+  min-width: 0;
+  overflow-wrap: break-word;
+  background: var(--cream);
+}
+.admin .panel,
+.admin .kpi {
+  color: var(--ink);
+  background: var(--ivory);
+  border-color: var(--line);
+}
+.admin .kpi__value,
+.admin .panel h2,
+.admin .panel h3,
+.admin .panel h4 {
+  color: var(--heading);
+}

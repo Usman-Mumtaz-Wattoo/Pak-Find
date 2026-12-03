@@ -1,0 +1,7 @@
+node_modules
+dist
+e2e/output
+*.local
+.env
+.env.*
+!.env.example

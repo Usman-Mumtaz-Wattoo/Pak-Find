@@ -1,0 +1,47 @@
+.account { padding-top: var(--space-5); }
+.account h1 { font-size: var(--fs-3xl); }
+.account__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-5); margin-top: var(--space-5); }
+.account__panel { border-radius: var(--radius-l); padding: var(--space-5); background: var(--ivory); border: 1px solid var(--line); box-shadow: var(--shadow-s); }
+.account__panel:first-child { background: linear-gradient(155deg, var(--ivory) 0%, var(--mint-50) 100%); border-color: var(--line-strong); }
+.account__panel h2 { font-size: var(--fs-lg); }
+.account__checks { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-4); }
+.account__checks li { display: grid; grid-template-columns: auto 1fr auto; gap: var(--space-3); align-items: center; }
+.account__checks li div { display: grid; min-width: 0; }
+.account__checks li div span { color: var(--ink-3); font-size: var(--fs-sm); overflow-wrap: anywhere; }
+.account__facts { margin: var(--space-5) 0 0; display: grid; gap: var(--space-3); }
+.account__facts div { display: flex; justify-content: space-between; gap: var(--space-3); border-top: 1px solid var(--line); padding-top: var(--space-3); }
+.account__facts dt { color: var(--ink-3); }
+.account__facts dd { margin: 0; font-weight: 600; }
+.account__links { padding-left: 1.1em; margin: 0 0 var(--space-5); display: grid; gap: var(--space-2); }
+@media (max-width: 960px) { .account__grid { grid-template-columns: 1fr; } }
+.account__activity { margin-top: var(--space-7); display: grid; gap: var(--space-4); }
+.account__activity h2 { font-size: var(--fs-2xl); margin: 0; }
+.account__activity-panel { display: grid; gap: var(--space-3); animation: rise 320ms var(--ease); }
+.activity-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
+.activity-card { padding: var(--space-4) var(--space-5); border-radius: var(--radius-l); display: grid; gap: var(--space-3); }
+.activity-card h3 { margin: 0; font-size: var(--fs-md); }
+.activity-card p { margin: 0; }
+.activity-card--unread { border-left: 4px solid var(--forest) !important; }
+.activity-card__main { display: flex; justify-content: space-between; gap: var(--space-3); align-items: flex-start; flex-wrap: wrap; }
+.activity-card__side { display: flex; gap: var(--space-3); align-items: center; }
+.otp-reveal { display: grid; gap: 4px; padding: var(--space-4); border-radius: var(--radius-m); background: var(--mint); }
+.otp-reveal__code { font: 700 2rem/1 var(--font-display); letter-spacing: 0.3em; color: var(--heading); }
+.order-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.order-items li { display: flex; justify-content: space-between; gap: var(--space-3); flex-wrap: wrap; padding: 6px 0; border-top: 1px dashed var(--line); font-size: var(--fs-sm); }
+
+/* ---------- 2026-12 account refresh ---------- */
+.account__hero { display: flex; align-items: center; gap: var(--space-4); flex-wrap: wrap; padding: var(--space-5); border-radius: var(--radius-xl); background: radial-gradient(60% 140% at 100% 0%, rgba(213, 174, 112, 0.2), transparent 70%), var(--brand-navy); color: #EEF1F5; }
+.account__avatar { flex: none; width: 60px; height: 60px; display: grid; place-items: center; border-radius: 18px; background: var(--brand-gold); color: var(--brand-navy); font: 700 1.6rem var(--font-display); }
+.account__who { flex: 1; min-width: 0; }
+.account .account__who h1 { margin: 0; color: #F7F8FA; font-size: var(--fs-2xl); }
+.account__who p { margin: 4px 0 0; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; color: rgba(238, 241, 245, 0.8); font-size: var(--fs-sm); }
+.account__who .badge { text-transform: capitalize; background: rgba(255, 255, 255, 0.1); color: #EEF1F5; }
+.account__jump { display: flex; gap: 6px; flex-wrap: wrap; }
+.account__jump a { padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(238, 241, 245, 0.25); color: #EEF1F5; font-size: var(--fs-sm); font-weight: 600; text-decoration: none; }
+.account__jump a:hover { background: rgba(255, 255, 255, 0.08); border-color: var(--brand-gold); }
+.account__grid { align-items: start; }
+.account__panel { box-shadow: none; }
+.account__panel:first-child { background: var(--ivory); border-color: var(--line); }
+.account__links { list-style: none; padding: 0; gap: 0; }
+.account__links li a { display: flex; justify-content: space-between; padding: 11px 0; border-bottom: 1px solid var(--line); color: var(--heading); font-weight: 500; text-decoration: none; }
+.account__links li a:hover { color: var(--forest); }

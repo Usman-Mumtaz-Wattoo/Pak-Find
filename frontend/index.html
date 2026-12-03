@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="PakFind helps you discover products from Pakistani brands and local sellers, compare options and check seller information before you buy." />
+    <meta name="theme-color" content="#101D2B" />
+    <meta name="color-scheme" content="light dark" />
+    <title>PakFind — find it locally in Pakistan</title>
+    <script>
+      // Apply the saved theme (or the device preference on a first visit) before the first paint,
+      // so the page never flashes the wrong colours. Mirrors src/theme/ThemeContext.tsx.
+      (function () {
+        var t = null
+        try { t = localStorage.getItem('pakfind.theme') } catch (e) {}
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        }
+        document.documentElement.setAttribute('data-theme', t)
+        var m = document.querySelector('meta[name="theme-color"]')
+        if (m) m.setAttribute('content', t === 'dark' ? '#0B1520' : '#101D2B')
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
