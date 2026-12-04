@@ -9,3 +9,5 @@ __pycache__/
 venv/
 .idea/
 .vscode/
+# Claude file transfers
+.claude_transfer/
