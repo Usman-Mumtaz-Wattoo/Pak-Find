@@ -51,6 +51,10 @@ def create_application() -> FastAPI:
         openapi_url=f"{settings.API_V1_STR}/openapi.json" if docs else None,
         docs_url=f"{settings.API_V1_STR}/docs" if docs else None,
         redoc_url=f"{settings.API_V1_STR}/redoc" if docs else None,
+        # PakFind does not use FastAPI's built-in OpenTelemetry. Vercel installs its own
+        # telemetry hooks, which FastAPI's request logging cannot call (TypeError on every
+        # request), so it stays off.
+        telemetry={"tracing": False, "metrics": False, "logs": False},
     )
 
     # Attach security middlewares (last added runs first).
